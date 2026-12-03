@@ -1,0 +1,10 @@
+services:
+  procesador:
+    build: ./procesador
+
+  entrada:
+    build: ./entrada
+    ports:
+      - "8080:8000"
+    depends_on:
+      - procesador
